@@ -6,6 +6,8 @@ This [**GitHub**](https://github.com/devservice-ora) project, *2026*, contains t
 
 The benefits need careful study. Currently, within the leadership community, there are discussions about the *need to maintain human control*. **Imagine this**: each data center is powered by zillions of neurons and layers within a deep learning model, along with a super-intelligent machine whose intelligence far surpasses the combined intelligence of all the people on the planet. There is a real danger of ẠI if it's mishandled and unchecked. This freedom could lead to humanity's collapse and the rise of cybernetic intelligence, leaving humans without purpose in the world.
 
+With careful consideration, all AI devices, hardware, and software need a kill switch. Like any system engineered by humans, no matter how sophisticated or complex its encryption is, it can be cracked with enough intelligence. Even if we slow the inevitable development, someone—or an adversary—will abuse it, and that abuse will go unchecked. **That is my fear**.
+
 **See also** [Artificial Intelligence (AI) and Emerging Technologies (2026)](https://github.com/devservice-ora/AI/blob/main/Reflection%20on%20AI%20and%20Emerging%20Technologies.pdf)
 
 ## 📂 Repository Structure
