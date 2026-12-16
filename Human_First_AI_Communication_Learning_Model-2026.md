@@ -39,6 +39,8 @@ This learning model is grounded in James's longitudinal empirical research exami
 
 ## The 4-Stage "Human-First AI Communication" Learning Model
 
+!["Human-First AI Communication" Learning Model Diagram](https://github.com/devservice-ora/AI/blob/main/Evolving_from_Digital_Communication_to_Human_First_AI_Fluency.jpeg)
+
 ### Stage 1: Awareness & Baseline Audit (The Modern Netiquette Diagnostic)
 
 * **Objective:** Challenge the assumption that being "tech-savvy" with modern interfaces equals being ethically or critically literate.
