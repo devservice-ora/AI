@@ -10,7 +10,7 @@ Upon completing this learning model, educators, students, and communicators will
 
 2. **Apply Human-Centered AI Etiquette ("Remember the Human"):** Calibrate AI-generated drafts to preserve authentic human voice and empathy, eliminate "lazy automation" in sensitive contexts, and provide transparent disclosure when AI assists in communication.
 
-3. **Practice Ethical Attribution & Data Stewardship:** Navigate tiered AI-usage policies using transparent prompt logs and process-based documentation while safeguarding personal, institutional, and student records in alignment with FERPA and privacy standards.
+3. **Practice Ethical Attribution & Data Stewardship:** Navigate tiered AI-usage policies using transparent prompt logs and process-based documentation while safeguarding personal, institutional, and student records in alignment with [FERPA](https://studentprivacy.ed.gov/content/family-educational-rights-and-privacy-act) and privacy standards.
 
 4. **Design Equitable, Hybrid Learning Workflows:** Leverage AI as an accessible, self-paced supplemental scaffold for diverse learner profiles while maintaining academic integrity through human-centered checkpoints and collaborative verification.
 
@@ -87,7 +87,7 @@ This learning model is grounded in James's longitudinal empirical research exami
 
   * **From:** Plagiarism detection and rigid surveillance.
 
-  * **To:** Three-tier AI attribution, data privacy (FERPA compliance), and process-based verification.
+  * **To:** Three-tier AI attribution, data privacy ([FERPA](https://studentprivacy.ed.gov/content/family-educational-rights-and-privacy-act) compliance), and process-based verification.
 
 * **Core Principles:**
 
@@ -177,4 +177,4 @@ Instead of sending an unedited AI email, James writes a personal note in his own
 
 * **Supports Equity:** Provides an on-demand, self-paced scaffold tailored to a part-time learner without replacing the high-value one-on-one lab touchpoint.
 
-* **Protects Integrity & Privacy:** Complies fully with FERPA and models transparent AI attribution for students.
+* **Protects Integrity & Privacy:** Complies fully with [FERPA](https://studentprivacy.ed.gov/content/family-educational-rights-and-privacy-act) and models transparent AI attribution for students.
