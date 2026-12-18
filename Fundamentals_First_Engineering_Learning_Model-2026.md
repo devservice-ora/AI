@@ -4,13 +4,22 @@
 
 **📚 Scope:** All Programming Courses & Enterprise Engineering Preparation
 
-**🏷️ Version:** 1.0  
-**📌 Category:** AI Pedagogy & Software Engineering Mindset  
+**🏷️ Version:** 1.0
+
+**📌 Category:** AI Pedagogy & Software Engineering Mindset
+
 **⏱️ Applicability:** Labs, Projects, Code Reviews & Assessments
 
 > **💡 Core Philosophy:** Syntax can be automated, but core logic is unyielding. True competence in Computer Science and Engineering requires mastering foundational concepts, logic, and data structures *before* leveraging AI as a co-pilot.
 
----
+## 📝 Description
+
+The **Fundamentals-First Engineering Learning Model (FF-ELM)** is a four-stage framework designed to ensure students master core computer science concepts, logic, and data structures *before* using AI tools as a co-pilot:
+
+1. **Conceptual Foundation:** Build the mental model and pseudo-code using AI strictly for explanations, not code generation.
+2. **Independent Implementation:** Write, test, and debug working code from scratch to develop genuine problem-solving intuition.
+3. **Guided AI Co-Pilot Review:** Use AI to review *already functioning* code for style, formatting, and performance optimization.
+4. **The Litmus Test:** Defend the submitted code in a live review or oral explanation—if you cannot explain every line, you did not learn it and receive no credit.
 
 ## 🎯 Expected Learning Outcomes
 
@@ -23,8 +32,6 @@ By progressing through this model, learners will be able to:
 3. 🛠️ **Verify, debug, and optimize self-authored code** for style, performance, stability, and security.
 
 4. 🗣️ **Defend every line of submitted code** in a live code review or oral explanation.
-
----
 
 ## 🔄 Model Overview (Diagram)
 
@@ -43,9 +50,8 @@ By progressing through this model, learners will be able to:
           ▼
 [Stage 4: ⚖️ The Litmus Test (Accountability & Defense)]
    (Live code review / oral explanation — Explain it to earn credit)
-```
 
----
+```
 
 ## 🚀 1. Stage-by-Stage Learning Workflow
 
@@ -93,25 +99,19 @@ By progressing through this model, learners will be able to:
 
 * **🏆 Golden Rule:** *If you cannot explain it, you did not learn it—and it will not receive credit.*
 
----
-
 ## 📊 2. Quick-Reference Boundaries
 
 | 📌 Phase / Activity | 🟢 Permitted (Learning Aid) | 🔴 Prohibited (Shortcut) | 
-| :--- | :--- | :--- | 
+| ----- | ----- | ----- | 
 | **📚 Concept Exploration** | Alternative explanations of theory & data structures | Bypassing foundational understanding | 
 | **🗺️ Design & Planning** | High-level pseudo-code & architectural brainstorming | Having AI generate full lab or project architecture | 
 | **💻 Coding & Implementation** | Debugging your own logic after independent effort | Direct code generation or blind copy-pasting | 
 | **⚡ Optimization** | Reviewing *already functioning* code for style & performance | Submitting unverified AI rewrites | 
 | **📝 Assessments** | Applying mastered fundamentals independently | Any AI use during quizzes, synchronous exams, or locked-down assessments | 
 
----
-
 ## 🔍 3. Research & Continuous Evaluation Question
 
 > Does increased engagement with AI tools enhance students' learning outcomes, facilitate deeper conceptual understanding, and better prepare them to excel and collaborate effectively in coursework and enterprise engineering?
-
----
 
 ## 📎 4. Companion Resources
 
