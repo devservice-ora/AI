@@ -4,6 +4,16 @@
 
 Grounded in the **Train of Thought Synthesis (TOTS)** framework and adapted from the pedagogical foundations of previous research in mobile technology, the **AI-Assisted Device Train of Thought Synthesis (AID-TOTS) Learning Model** drives a fundamental paradigm shift from passive classroom note-taking to active, interactive AI-assisted learning[cite: 1]. By treating **AI-assisted devices** (smartphones, AI-enabled laptops, tablets, wearables, and multimodal voice/text assistants) as portable **cognitive mindtools** rather than shortcut answer generators, the model decomposes complex subject matter into structured, self-paced sub-steps anchored on prior knowledge[cite: 1]. This interactive engagement reduces working-memory bottlenecks, elevates live classroom dialogue into collaborative human-AI synthesis, and enables learners to consolidate and achieve durable new knowledge for reliable later retrieval[cite: 1].
 
+## 🎯 Learning Outcomes
+
+Upon completing instruction grounded in the AID-TOTS Learning Model, learners will be able to:
+
+* **🧱 Deconstruct Complex Concepts:** Break down multifaceted theories, technical systems, and lecture material into structured, bite-sized sub-steps anchored to prior knowledge.
+* **⏱️ Self-Regulate Multimodal Learning:** Manage their own pacing and resolve conceptual gaps through iterative, conversational inquiry on AI-assisted devices across visual, auditory, and tactile modalities.
+* **🤝 Engage in Triadic Collaborative Inquiry:** Participate actively in synchronous Socratic dialogue, peer critique, and real-time problem-solving alongside instructors and AI-assisted tools—replacing passive note-taking with higher-order synthesis.
+* **🔁 Demonstrate Durable Retrieval:** Verify mastery through unassisted recall checks, transferring concepts from working memory into structured long-term knowledge indexed for reliable later retrieval.
+* **🧭 Apply Personal Knowledge Management (PKM) Mastery:** Independently execute the five core PKM tasks—**finding, categorizing, distinguishing, assessing, and relating**—using AI-assisted devices as cognitive mindtools in academic and real-world contexts.
+
 ## 🏗️ Core Architecture: TOTS + AI-Assisted Devices
 
 * **Cognitive Scaffolding & Decomposition:** Directly assists learners in breaking complex lectures and technical concepts into granular, step-by-step multimodal modules (semantic structure), anchoring new concepts onto prior experiences while shifting effort away from simultaneous note-taking overload toward active comprehension and structured encoding for later retrieval.
@@ -21,16 +31,6 @@ Grounded in the **Train of Thought Synthesis (TOTS)** framework and adapted from
 | **3. Immerse & Co-Construct** | **Triadic Collaborative Inquiry** | Synchronous classroom time shifts from passive transcription to active discussion, Socratic questioning, peer banter, and triadic problem-solving among students, instructors, and AI-assisted devices. | Replaces the working-memory bottleneck of simultaneous listening and note-taking with deep human-led inquiry and rapid AI simulation. |
 | **4. Iterate & Crystallize** | **Recursive Reinforcement & Recall** | Learners engage in direct, iterative dialogue and guided walkthroughs on AI-assisted devices ("question, interact, and learn"), self-regulating pacing to resolve conceptual gaps before completing an unassisted recall check. | Engages intermodal perception; recursive interaction and unassisted verification solidify working memory into durable new knowledge indexed for later retrieval. |
 | **5. Synthesize & Transfer** | **Autonomous MindTool Mastery** | Learners execute five core personal knowledge management tasks—**finding, categorizing, distinguishing, assessing, and relating**—using AI-assisted devices as cognitive partners across peer networks and real-world tasks. | Completes the Train of Thought Synthesis: learners transition from passive note-takers to autonomous knowledge producers capable of retrieving and applying new knowledge[cite: 1]. |
-
-## 🎯 Learning Outcomes
-
-Upon completing instruction grounded in the AID-TOTS Learning Model, learners will be able to:
-
-* **🧱 Deconstruct Complex Concepts:** Break down multifaceted theories, technical systems, and lecture material into structured, bite-sized sub-steps anchored to prior knowledge.
-* **⏱️ Self-Regulate Multimodal Learning:** Manage their own pacing and resolve conceptual gaps through iterative, conversational inquiry on AI-assisted devices across visual, auditory, and tactile modalities.
-* **🤝 Engage in Triadic Collaborative Inquiry:** Participate actively in synchronous Socratic dialogue, peer critique, and real-time problem-solving alongside instructors and AI-assisted tools—replacing passive note-taking with higher-order synthesis.
-* **🔁 Demonstrate Durable Retrieval:** Verify mastery through unassisted recall checks, transferring concepts from working memory into structured long-term knowledge indexed for reliable later retrieval.
-* **🧭 Apply Personal Knowledge Management (PKM) Mastery:** Independently execute the five core PKM tasks—**finding, categorizing, distinguishing, assessing, and relating**—using AI-assisted devices as cognitive mindtools in academic and real-world contexts.
 
 ## ⚙️ Operational Principles for AID-TOTS Implementation
 
