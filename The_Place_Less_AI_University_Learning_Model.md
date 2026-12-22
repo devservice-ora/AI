@@ -4,7 +4,7 @@
 
 ## 📋 Overview
 
-Traditional higher education was built around a physical campus tasked with three core functions: the **creation**, **preservation**, and **transmission** of knowledge. Historically, the traditional university attempted to make this work mobile simply by untangling courses from local constraints—translating print textbooks to the Web, packaging static lectures, and relying on web portals and early mobile devices to reach distance learners. Building on my work as a pioneer in Technology and Learning doctoral research at Alliant University—which examined learner-centered paradigms, collaborative structures, and the Learning College and Community Learning System frameworks alongside a case study of classroom podcasting at Ohlone Community College (Pham J.)—this early approach stopped short of true transformation. Rather than treating online platforms and mobile devices merely as distribution channels for static content, my doctoral work demonstrated how mobile technology can serve as an active thinking tool that supports personal knowledge management, adapts to diverse learning styles, and empowers learners to engage collaboratively beyond campus walls.
+Traditional higher education was built around a physical campus tasked with three core functions: the **creation**, **preservation**, and **transmission** of knowledge. Historically, the traditional university attempted to make this work mobile simply by untangling courses from local constraints—translating print textbooks to the Web, packaging static lectures, and relying on web portals and early mobile devices to reach distance learners. Building on my work as a pioneer in Technology and Learning doctoral research at Alliant University—which examined learner-centered paradigms, collaborative structures, and the Learning College and Community Learning System frameworks alongside a case study of classroom podcasting at Ohlone College—this early approach stopped short of true transformation. Rather than treating online platforms and mobile devices merely as distribution channels for static content, my doctoral work demonstrated how mobile technology can serve as an active thinking tool that supports personal knowledge management, adapts to diverse learning styles, and empowers learners to engage collaboratively beyond campus walls.
 
 In **future AI education**, **AI-Mediated Learning** completes that disruption by introducing the **AI-Instructor**—an adaptive, always-available pedagogical layer that can synthesize, personalize, tutor, and evaluate knowledge on demand across any device. Because the AI-Instructor unbundles real-time instruction from physical attendance, the campus is no longer the primary gatekeeper of higher education. Rather than duplicating physical classrooms online, this **Learning Model** shifts education from *site-bound delivery* to *AI-orchestrated, ubiquitous learning*, anchored by a **Human-in-the-Loop** governance and mentorship layer.
 
@@ -161,7 +161,9 @@ flowchart TD
 
 ## 📊 Data References
 
-* **Pham, J. A case study of classroom podcast in Ohlone Community College. Ph.D. thesis**, *Alliant University, San Francisco Bay* (March 2010) — [LearnTechLib](https://www.learntechlib.org/p/127527/)
+* **A Case Study of Classroom Podcast in Ohlone Community College. Ph.D. thesis**, *Alliant University, San Francisco Bay* (March 2010)
+
+  * Source: [LearnTechLib - The Learning and Technology Libary](https://www.learntechlib.org/p/127527/)
 
 * **California State University (CSU) Systemwide AI Deployment (2025–2026):** Announced the nation's largest deployment of OpenAI's ChatGPT Edu, providing AI tools and training access to 460,000+ students and 63,000+ faculty and staff across 23 campuses.
 
