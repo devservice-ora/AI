@@ -108,23 +108,12 @@ The end of *campus-based instruction* does not mean the end of *educators* or *u
 [![The Place-Less AI University Model Diagram](https://github.com/devservice-ora/AI/blob/main/The_Place_Less_AI_University_Learning_Model.jpeg)](https://github.com/devservice-ora/AI/blob/main/The_Place_Less_AI_University_Learning_Model.jpeg)
 
 ```mermaid
-flowchart TD
-    subgraph U ["Traditional Campuses (Multiple Universities)"]
-        U1["University A<br/>(Physical Co-Presence)"]
-        U2["University B<br/>(Physical Co-Presence)"]
-        U3["University C<br/>(Static Virtual Portals)"]
-    end
-
-    U1 --> DC["Data-Centered AI University<br/>(Centralized AI Learning Hub)"]
-    U2 --> DC
-    U3 --> DC
-
-    DC --> D["AI-Instructor Layer<br/>(24/7 Tutoring & Feedback)"]
-    D --> E["Creation<br/>(Human + AI Co-Design)"]
-    D --> F["Preservation<br/>(Dynamic Knowledge Graphs)"]
-    D --> G["Transmission<br/>(Adaptive Multimodal Delivery)"]
-    E & F & G --> H["Human-in-the-Loop Layer<br/>(Verification, Mentorship & Ethics)"]
-    H --> I["Verified Mastery &<br/>Accredited Credentials"]
+flowchart LR
+    U["Traditional Campuses<br/>(Physical & Virtual)"] --> DC["AI Learning Hub"]
+    DC --> AI["AI-Instructor Layer"]
+    AI --> Core["Creation • Preservation<br/>• Transmission"]
+    Core --> H["Human-in-the-Loop"]
+    H --> I["Verified Credentials"]
 ```
 
 ## ⚖️ Scope & Practical Boundaries
