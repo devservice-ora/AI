@@ -172,10 +172,10 @@ flowchart LR
 
 ## 📚 Source & Lineage
 
-Adapted and expanded from Jim Pham's presentation *Virtual University: Working through the Work of Making Work Mobile* (based on Robins, Chapter 5), reimagined for **future AI education** within the **TOTS Learning Model** series.
+Adapted and expanded from Jim D. Pham's doctoral research *Virtual University: Working through the Work of Making Work Mobile* (based on Robins, Chapter 5), reimagined for **future AI education** within the **TOTS Learning Model** series.
 
 ### Related Models
 
-* *AAKS Learning Model* — Centered Knowledge Data Center framing
+* [AAKS Learning Model](https://github.com/devservice-ora/AI/blob/main/AI_Anchored_Knowledge_Synthesis_Learning_Model-2026.md) — Centered Knowledge Data Center framing
 
-* *Fundamentals First, AI Second* — Independent verification & technical workflow
+* [Fundamentals First, AI Second](https://github.com/devservice-ora/AI/blob/main/TOTS_Access_Equitable_AI_Infrastructure_Fundamentals_First_Learning_Model.md) — Independent verification & technical workflow
