@@ -8,9 +8,9 @@
 
 * **Summer 2026:** CS-102 — Introduction to C++ Programming
 * **Fall 2026:** CS-142 & CNET-142 — Introduction to Python Programming
-* **Pilot Outcomes:** The pilot programs were successful—students' test scores improved, and students seemed more eager to learn.
+* **Pilot Outcomes:** The pilot programs were successful—students' test scores improved, and students seemed more eager to learn. *(Metrics summary below.)*
 
-> **Quick Jump:** [🧠 Model Alignment](#-model-alignment-tots-place-less-ai-university--the-diff-model) • [🎯 Learning Objective](#-learning-objective) • [📋 100-Point Rubric](#-100-point-rubric--learning-outcomes) • [📦 Submission Checklist](#-submission-checklist) • [🤝 Dual-Instructor Workflow](#-dual-instructor-grading-workflow-ai-instructor--human-instructor) • [💻 Worked Sample](#-worked-sample-overtime-pay-calculator) • [🔄 Cross-Course & CSV](#-cross-course--lms-adaptability) • [📚](#-references) References
+> **Quick Jump:** [🧠 Model Alignment](#-model-alignment-tots-place-less-ai-university--the-diff-model) • [🎯 Learning Objective](#-learning-objective) • [📋 100-Point Rubric](#-100-point-rubric--learning-outcomes) • [📦 Submission Checklist](#-submission-checklist) • [🤝 Dual-Instructor Workflow](#-dual-instructor-grading-workflow-ai-instructor--human-instructor) • [💻 Worked Sample](#-worked-sample-overtime-pay-calculator) • [📊 Calibration Example](#-calibration-example-mid-tier--flagged-submission) • [🔄 Cross-Course & CSV](#-cross-course--lms-adaptability) • [📚 References](#-references)
 
 ## 🧠 Model Alignment: TOTS, Place-Less AI University & the DIFF Model
 
@@ -22,7 +22,17 @@ Within the **Place-Less AI University** architecture, learning shifts from stati
 
 * **Human-in-the-Loop Governance:** Both the learning process and final grading pair automated **AI-Instructor** diagnostics with **Human-Instructor** oversight to verify authentic comprehension.
 
-> **Live Classroom Pilot:** This model underwent live classroom validation in **Summer 2026 CS-102 (Introduction to C++ Programming)** and **Fall 2026 CS-142 and CNET-142 (Introduction to Python Programming)**.
+> **Live Classroom Pilot:** This model underwent live classroom validation in **Summer 2026 CS-102 (Introduction to C++ Programming)** and **Fall 2026 CS-142 and CNET-142 (Introduction to Python Programming)**. The pilot programs were successful; students' test scores improved, and students seemed more eager to learn.
+
+### 📈 Pilot Outcomes Summary *(Template for Institutional Reporting)*
+
+| Metric | Baseline Cohort (Pre-DIFF) | Pilot Cohort (DIFF Model) | Delta / Observation |
+| :--- | :---: | :---: | :--- |
+| **Courses / Terms** | Prior offerings | Summer 2026 (CS-102), Fall 2026 (CS-142, CNET-142) | Multi-language validation (C++ & Python) |
+| **Sample Size ($n$)** | `[Insert n]` | `[Insert n]` | Anonymized roster totals |
+| **Avg. Exam / Test Score** | `[Insert %]` | `[Insert %]` | **Improved** (`+[Insert Δ]%` gain) |
+| **Student Engagement / Eagerness** | `[Insert baseline]` | `[Insert % positive]` | Students reported higher eagerness to learn |
+| **Authenticity Flag Rate** | N/A | `[Insert %]` | Share requiring 2-minute walkthrough |
 
 ```mermaid
 flowchart LR
@@ -189,6 +199,20 @@ int main() {
 * **AI-Instructor Provisional Score:** **90 / 90** on automated checks (Sections 1–3 + diff check; Section 2 receives full 10/10 for clean exit with `std::cerr`). Authenticity signals: **Pass** (natural style progression, prompt matches diff, reflection references adopted fixes).
 * **Human-Instructor Final Review:** Authenticity approved, screenshots verified (5/5), reflection demonstrates clear comprehension (5/5).
 * **Final Authorized Score:** **100 / 100**
+
+## 📊 Calibration Example: Mid-Tier & Flagged Submission
+
+To help instructors and TAs calibrate partial credit and authenticity review, below is a typical **76 / 100** submission profile on the same Overtime Pay Calculator assignment:
+
+| Rubric Section | Score | Observed Issue | Grading Rationale |
+| :--- | :---: | :--- | :--- |
+| **1. Program Logic** *(40 pts)* | **34 / 40** | Core overtime formula works (`15/15`, `15/15`), but `hours = 40` triggers overtime branch due to `>=` instead of `>` (`4/10`). | Minor boundary error does not break typical inputs but loses edge-case credit. |
+| **2. Defensive Programming** *(20 pts)* | **12 / 20** | Checks `hours < 0` (`6/10`), prints `"Bad input"` without checking `std::cin` stream state or non-numeric input (`6/10`). | Partial credit for range guard; lacks type-failure protection and actionable error messaging. |
+| **3. Architecture & Style** *(20 pts)* | **14 / 20** | `40` and `1.5` remain hardcoded magic numbers (`4/10`), clean decimal formatting (`5/5`), consistent naming/indentation (`5/5`). | Readable output and style, but missed constant abstraction. |
+| **4. Submission & Analysis** *(20 pts)* | **16 / 20** | Both files compile (`5/5`, `5/5`), screenshots included (`5/5`), reflection only says *"AI made my code better"* (`1/5`). | Triggers **Authenticity Signal #3 (Reflection Alignment)**—fails to reference a concrete diff change. |
+
+* **AI-Instructor Note:** `Flagged — Reflection Alignment` (generic reflection does not cite specific `Original` vs. `AI-Improved` edits).
+* **Human-Instructor Action:** Confirms partial credit (`76 / 100`) and leaves a coaching comment asking the student to revise the reflection next lab—or conducts a brief 2-minute walkthrough if needed.
 
 ## 🔄 Cross-Course & LMS Adaptability
 
