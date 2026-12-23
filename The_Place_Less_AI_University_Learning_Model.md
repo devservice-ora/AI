@@ -6,7 +6,7 @@
 
 Traditional higher education was built around a physical campus tasked with three core functions: the **creation**, **preservation**, and **transmission** of knowledge. Historically, the traditional university attempted to make this work mobile simply by untangling courses from local constraints—translating print textbooks to the Web, packaging static lectures, and relying on web portals and early mobile devices to reach distance learners. Building on my work as a pioneer in Technology and Learning doctoral research at Alliant University—which examined learner-centered paradigms, collaborative structures, and the Learning College and Community Learning System frameworks alongside a case study of classroom podcasting at Ohlone College—this early approach stopped short of true transformation. Rather than treating online platforms and mobile devices merely as distribution channels for static content, my doctoral work demonstrated how mobile technology can serve as an active thinking tool that supports personal knowledge management, adapts to diverse learning styles, and empowers learners to engage collaboratively beyond campus walls.
 
-**AI-mediated learning** advances this structural shift by introducing an  **AI-Instructor**: an adaptive, continuously accessible pedagogical layer capable of synthesizing, personalizing, tutoring, and evaluating knowledge on demand across digital devices. By decoupling synchronous instruction from physical attendance, this approach reduces the traditional role of the campus as the primary gatekeeper of higher education. Rather than merely replicating physical classrooms in online environments, this **Learning Model** reorients education from location-bound delivery toward ubiquitous, AI-orchestrated learning, underpinned by **Human-in-the-Loop** governance and mentorship.
+**AI-mediated learning** advances this structural shift by introducing an **AI-Instructor**: an adaptive, continuously accessible pedagogical layer capable of synthesizing, personalizing, tutoring, and evaluating knowledge on demand across digital devices. By decoupling synchronous instruction from physical attendance, this approach reduces the traditional role of the campus as the primary gatekeeper of higher education. Rather than merely replicating physical classrooms in online environments, this **Learning Model** reorients education from location-bound delivery toward ubiquitous, AI-orchestrated learning, underpinned by **Human-in-the-Loop** governance and mentorship.
 
 ## 🎯 Learning Outcomes
 
@@ -20,9 +20,9 @@ By adopting or studying this Learning Model, learners, educators, and institutio
 
 4. **Apply Human-in-the-Loop Verification**: Maintain critical thinking, academic integrity, ethical oversight, and domain judgment alongside the AI-Instructor.
 
-## 🔄 From the Traditional University to Future AI Education
+## 🔄 From the Traditional University to AI-Mediated Learning
 
-| Dimension | Traditional Campus | Traditional Virtual University | Future AI-Mediated Learning Model | 
+| Dimension | Traditional Campus | Traditional Virtual University | AI-Mediated Learning Model | 
 | ----- | ----- | ----- | ----- | 
 | **Core Role** | Physical creation, preservation, & transmission of knowledge | Web-hosted distribution of packaged lectures | Continuous, personalized co-creation & synthesis with an **AI-Instructor** | 
 | **Instruction** | Fixed-schedule lectures by a single instructor | Recorded videos & standalone self-study modules | 24/7 adaptive **AI-Instructor** paired with **Human-in-the-Loop** mentorship | 
@@ -105,8 +105,6 @@ The end of *campus-based instruction* does not mean the end of *educators* or *u
 
 ## 📊 Visual Architecture
 
-[![The Place-Less AI University Model Diagram](https://github.com/devservice-ora/AI/blob/main/The_Place_Less_AI_University_Learning_Model.jpeg)](https://github.com/devservice-ora/AI/blob/main/The_Place_Less_AI_University_Learning_Model.jpeg)
-
 ```mermaid
 flowchart LR
     U["Traditional Campuses<br/>(Physical & Virtual)"] --> DC["AI Learning Hub"]
@@ -150,9 +148,9 @@ flowchart LR
 
 ## 📊 Data References
 
-* **A Case Study of Classroom Podcast in Ohlone Community College. Ph.D. thesis**, *Alliant University, San Francisco Bay* (March 2010)
+* **A Case Study of Classroom Podcast in Ohlone Community College. Doctoral dissertation**, *Alliant University, San Francisco Bay* (March 2010)
 
-  * Source: [LearnTechLib - The Learning and Technology Libary](https://www.learntechlib.org/p/127527/)
+  * Source: [LearnTechLib - The Learning and Technology Library](https://www.learntechlib.org/p/127527/)
 
 * **California State University (CSU) Systemwide AI Deployment (2025–2026):** Announced the nation's largest deployment of OpenAI's ChatGPT Edu, providing AI tools and training access to 460,000+ students and 63,000+ faculty and staff across 23 campuses.
 
@@ -172,10 +170,12 @@ flowchart LR
 
 ## 📚 Source & Lineage
 
-Adapted and expanded from Jim D. Pham's doctoral research *Virtual University: Working through the Work of Making Work Mobile* (based on Robins, Chapter 5), reimagined for **future AI education** within the **TOTS Learning Model** series.
+Adapted and expanded from **Dr. Jim D. Pham's** doctoral research *Virtual University: Working through the Work of Making Work Mobile* (based on Robins, Chapter 5), reimagined for **AI-mediated learning** within the **TOTS Learning Model** series.
 
 ### Related Models
 
 * [AAKS Learning Model](https://github.com/devservice-ora/AI/blob/main/AI_Anchored_Knowledge_Synthesis_Learning_Model-2026.md) — Centered Knowledge Data Center framing
 
 * [Fundamentals First, AI Second](https://github.com/devservice-ora/AI/blob/main/TOTS_Access_Equitable_AI_Infrastructure_Fundamentals_First_Learning_Model.md) — Independent verification & technical workflow
+
+* [DIFF Evaluation Rubric Model](https://github.com/devservice-ora/AI/blob/main/DIFF_Evaluation_Rubric_Model.md) — Dual-Instructor Fundamentals-First classroom grading rubric
