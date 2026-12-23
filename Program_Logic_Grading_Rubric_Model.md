@@ -1,12 +1,16 @@
-# Lab Assignment: Program Logic Grading Rubric Using Artificial Intelligence (AI) Assistant
+# AI-Assisted Programming Rubric: The DIFF Evaluation Model
 
 **Model Name:** **The Dual-Instructor Fundamentals-First (DIFF) Evaluation Model**
 
-**Instructor:** **Jim D. Pham**
+> **Model Origin:** Developed by **Dr. Jim D. Pham** in early 2026 and used in his programming classes at **Ohlone College**.
 
-**Course:** All Programming Courses
+**Live Classroom Pilot:**
 
-> **Quick Jump:** [🧠 Model Alignment](#-model-alignment-tots-place-less-ai-university--the-diff-model) • [🎯 Learning Objective](#-learning-objective) • [📋 100-Point Rubric](#-100-point-rubric--learning-outcomes) • [📦 Submission Checklist](#-submission-checklist) • [🤝 Dual-Instructor Workflow](#-dual-instructor-grading-workflow-ai-instructor--human-instructor) • [💻 Worked Sample](#-worked-sample-overtime-pay-calculator) • [🔄 Cross-Course & CSV](#-cross-course--lms-adaptability)
+* **Summer 2026:** CS-102 — Introduction to C++ Programming
+
+* **Fall 2026:** CS-142 & CNET-142 — Introduction to Python Programming
+
+> **Quick Jump:** [🧠 Model Alignment](#-model-alignment-tots-place-less-ai-university--the-diff-model) • [🎯 Learning Objective](#-learning-objective) • [📋 100-Point Rubric](#-100-point-rubric--learning-outcomes) • [📦 Submission Checklist](#-submission-checklist) • [🤝 Dual-Instructor Workflow](#-dual-instructor-grading-workflow-ai-instructor--human-instructor) • [💻 Worked Sample](#-worked-sample-overtime-pay-calculator) • [🔄 Cross-Course & CSV](#-cross-course--lms-adaptability) • [📚](#-references) References
 
 ## 🧠 Model Alignment: TOTS, Place-Less AI University & the DIFF Model
 
@@ -17,6 +21,8 @@ Within the **Place-Less AI University** architecture, learning shifts from stati
 * **AI Second (Cognitive Scaffolding):** Students engage the AI assistant to critique, refactor, and harden their logic into `Lab-Jim_Pham-AI-Improved.cpp`.
 
 * **Human-in-the-Loop Governance:** Both the learning process and final grading pair automated **AI-Instructor** diagnostics with **Human-Instructor** oversight to verify authentic comprehension.
+
+> **Live Classroom Pilot:** This model underwent live classroom validation in **Summer 2026 CS-102 (Introduction to C++ Programming)** and **Fall 2026 CS-142 and CNET-142 (Introduction to Python Programming)**.
 
 ```mermaid
 flowchart LR
@@ -32,20 +38,20 @@ Guided by the **DIFF / TOTS / Place-Less AI University** learning model, student
 
 ## 📋 100-Point Rubric & Learning Outcomes
 
-| Category | Criterion & Learning Outcome | Max Pts | Full-Credit Standard |
-| :--- | :--- | :---: | :--- |
-| **1. ⚙️ Program Logic & Functional Correctness** *(40 pts)* | **Core Requirements Implementation** | 15 | Translates prompt specifications, business rules, and formulas into working code that executes all required tasks accurately. |
-| | **Conditional Logic & Flow** | 15 | Control structures (`if`/`else`, loops, `switch`) evaluate accurately with no structural bugs, infinite loops, or logical dead ends. |
-| | **Boundary & Edge-Case Stability** | 10 | Handles unexpected inputs, critical thresholds, and extreme data limits without crashing or miscalculating. |
-| **2. 🛡️ Defensive Programming & Data Validation** *(20 pts)* | **Input Validation Structures** | 10 | Explicit error-checking mechanisms (e.g., `std::cin` state checks) catch out-of-bounds, illegal data types, or logically impossible inputs before calculation. |
-| | **Error Handling & Communication** | 10 | Displays clear, actionable error messages and **either** halts cleanly (e.g., `return 1` with `std::cerr`) **or** re-prompts safely on invalid data. Both earn full credit unless a retry loop is explicitly required by the prompt. |
-| **3. 🏗️ Architecture, Formatting & Maintainability** *(20 pts)* | **Elimination of Hardcoded Magic Values** | 10 | Abstracts configurable elements, static rates, and system thresholds into descriptive, scoped constants. |
-| | **Console Representation & Formatting** | 5 | Clean, consistent terminal output with uniform alignment, fixed decimal precision, and clean line breaks. |
-| | **Code Styling & Documentation** | 5 | Semantic naming (`camelCase` or `snake_case`), uniform indentation, proper bracket placement, and comments explaining complex logic. |
-| **4. 📦 Final Submission & Analysis** *(20 pts)* | **Original Deliverable** (`Lab-Jim_Pham-Original.cpp`) | 5 | Independent, unoptimized, yet fully functional source code that builds and compiles without syntax errors. |
-| | **AI-Improved Deliverable** (`Lab-Jim_Pham-AI-Improved.cpp`) | 5 | Refined source code incorporating concrete structural optimizations (e.g., input stream checking, constant abstraction, algorithmic cleanups) that builds cleanly. |
-| | **Visual Execution Evidence** | 5 | Clear, legible terminal screenshots demonstrating successful, bug-free execution runs for both versions. |
-| | **Technical Reflection Paragraph** | 5 | Concise 3–5 sentence analytical summary explaining mechanics, logical condition evaluation, and specific improvements adopted from peer/AI review. |
+| Category | Criterion & Learning Outcome | Max Pts | Full-Credit Standard | 
+| :--- | :--- | :---: | :--- | 
+| **1. ⚙️ Program Logic & Functional Correctness** *(40 pts)* | **Core Requirements Implementation** | 15 | Translates prompt specifications, business rules, and formulas into working code that executes all required tasks accurately. | 
+|  | **Conditional Logic & Flow** | 15 | Control structures (`if`/`else`, loops, `switch`) evaluate accurately with no structural bugs, infinite loops, or logical dead ends. | 
+|  | **Boundary & Edge-Case Stability** | 10 | Handles unexpected inputs, critical thresholds, and extreme data limits without crashing or miscalculating. | 
+| **2. 🛡️ Defensive Programming & Data Validation** *(20 pts)* | **Input Validation Structures** | 10 | Explicit error-checking mechanisms (e.g., `std::cin` state checks) catch out-of-bounds, illegal data types, or logically impossible inputs before calculation. | 
+|  | **Error Handling & Communication** | 10 | Displays clear, actionable error messages and **either** halts cleanly (e.g., `return 1` with `std::cerr`) **or** re-prompts safely on invalid data. Both earn full credit unless a retry loop is explicitly required by the prompt. | 
+| **3. 🏗️ Architecture, Formatting & Maintainability** *(20 pts)* | **Elimination of Hardcoded Magic Values** | 10 | Abstracts configurable elements, static rates, and system thresholds into descriptive, scoped constants. | 
+|  | **Console Representation & Formatting** | 5 | Clean, consistent terminal output with uniform alignment, fixed decimal precision, and clean line breaks. | 
+|  | **Code Styling & Documentation** | 5 | Semantic naming (`camelCase` or `snake_case`), uniform indentation, proper bracket placement, and comments explaining complex logic. | 
+| **4. 📦 Final Submission & Analysis** *(20 pts)* | **Original Deliverable** (`Lab-Jim_Pham-Original.cpp`) | 5 | Independent, unoptimized, yet fully functional source code that builds and compiles without syntax errors. | 
+|  | **AI-Improved Deliverable** (`Lab-Jim_Pham-AI-Improved.cpp`) | 5 | Refined source code incorporating concrete structural optimizations (e.g., input stream checking, constant abstraction, algorithmic cleanups) that builds cleanly. | 
+|  | **Visual Execution Evidence** | 5 | Clear, legible terminal screenshots demonstrating successful, bug-free execution runs for both versions. | 
+|  | **Technical Reflection Paragraph** | 5 | Concise 3–5 sentence analytical summary explaining mechanics, logical condition evaluation, and specific improvements adopted from peer/AI review. | 
 
 ## 📦 Submission Checklist
 
@@ -68,18 +74,18 @@ Before uploading to the LMS, verify you have included:
 
 > **Authenticity Policy:** *The Human-Instructor may request a 2-minute walkthrough of any line in either submitted file; credit for Section 4 depends on explaining your own code.*
 >
-> See also: [**Programming Assignment Checklist**](https://github.com/devservice-ora/AI/blob/main/AI%20Programming%20Assignment%20Checklist.md) • **Course Policy: AI Acceptable Use & The Engineering Mindset**
+> See also: [**Programming Assignment Checklist**](https://github.com/devservice-ora/AI/blob/main/AI%20Programming%20Assignment%20Checklist.md) • [**Course Policy: AI Acceptable Use & The Engineering Mindset**](https://github.com/devservice-ora/AI/blob/main/AI%20Acceptable%20Use%20Policy%3A%20Fundamentals%20First.md)
 
 ## 🤝 Dual-Instructor Grading Workflow: AI-Instructor & Human-Instructor
 
 Grounded in the **Place-Less AI University** governance structure, evaluation is divided between the **AI-Instructor** (data-centered structural audit and preliminary scoring) and the **Human-Instructor** (**Human-in-the-Loop** validation, contextual judgment, and final credentialing).
 
-| Rubric Area | 🤖 AI-Instructor (First-Pass Audit) | 👨‍🏫 Human-Instructor (Final Authority) |
-| :--- | :--- | :--- |
-| **1. Program Logic & Functional Correctness** *(40 pts)* | Checks control flow, infinite loops, and boundary/edge-case test inputs. | Calibrates partial credit and reviews creative alternative solutions. |
-| **2. Defensive Programming & Data Validation** *(20 pts)* | Scans for `std::cin` / type checks, range guards, and error messages. | Verifies clarity, usability, and prompt-specific validation requirements. |
-| **3. Architecture, Formatting & Maintainability** *(20 pts)* | Flags magic values, checks formatting, naming, comments, and `Original` vs. `AI-Improved` diff. | Evaluates readability, design intent, and code quality. |
-| **4. Final Submission & Analysis** *(20 pts)* | Confirms required files compile and runs the 3 objective authenticity checks below. | Inspects screenshots, grades the reflection, runs any 2-minute walkthroughs, and signs off on the final score. |
+| Rubric Area | 🤖 AI-Instructor (First-Pass Audit) | 👨‍🏫 Human-Instructor (Final Authority) | 
+| :--- | :--- | :--- | 
+| **1. Program Logic & Functional Correctness** *(40 pts)* | Checks control flow, infinite loops, and boundary/edge-case test inputs. | Calibrates partial credit and reviews creative alternative solutions. | 
+| **2. Defensive Programming & Data Validation** *(20 pts)* | Scans for `std::cin` / type checks, range guards, and error messages. | Verifies clarity, usability, and prompt-specific validation requirements. | 
+| **3. Architecture, Formatting & Maintainability** *(20 pts)* | Flags magic values, checks formatting, naming, comments, and `Original` vs. `AI-Improved` diff. | Evaluates readability, design intent, and code quality. | 
+| **4. Final Submission & Analysis** *(20 pts)* | Confirms required files compile and runs the 3 objective authenticity checks below. | Inspects screenshots, grades the reflection, runs any 2-minute walkthroughs, and signs off on the final score. | 
 
 ### 🔍 AI-Instructor Authenticity Signals
 
@@ -212,3 +218,13 @@ AI-Improved Deliverable,Refined source file incorporating concrete structural op
 Visual Execution Evidence,Clear legible terminal screenshots verifying successful bug-free runs for both versions.,5,5,4,3,0-2
 Technical Reflection Paragraph,Concise 3-5 sentence analytical summary of mechanics logical conditions and adopted improvements.,5,5,4,3,0-2
 ```
+
+## 📚 References
+
+* **Train of Thought Synthesis (TOTS) Learning Model & TOTS Solutions, LLC:** [totsllc.com](https://totsllc.com)
+* **Place-Less AI University Learning Model:** [`The_Place_Less_AI_University_Learning_Model.jpeg`](https://github.com/devservice-ora/AI/blob/main/The_Place_Less_AI_University_Learning_Model.jpeg) — *devservice-ora/AI Repository*
+* **AI Acceptable Use Policy (Fundamentals First):** [`AI Acceptable Use Policy: Fundamentals First.md`](https://github.com/devservice-ora/AI/blob/main/AI%20Acceptable%20Use%20Policy%3A%20Fundamentals%20First.md) — *devservice-ora/AI Repository*
+* **Programming Assignment Checklist:** [`AI Programming Assignment Checklist.md`](https://github.com/devservice-ora/AI/blob/main/AI%20Programming%20Assignment%20Checklist.md) — *devservice-ora/AI Repository*
+* **Live Classroom Pilot Courses (Ohlone College):**
+  * *Summer 2026:* CS-102 — Introduction to C++ Programming
+  * *Fall 2026:* CS-142 & CNET-142 — Introduction to Python Programming
