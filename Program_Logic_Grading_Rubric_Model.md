@@ -4,7 +4,7 @@
 
 > **Model Origin:** Developed by **[Dr. Jim D. Pham](https://github.com/devservice-ora/AI/blob/main/My%20Professional%20Portfolio.md)** in early 2026 and used in his programming classes at **Ohlone College**.
 
-**Live Classroom Pilot:**
+**Live Online Class Pilot:**
 
 * **Summer 2026:** CS-102 — Introduction to C++ Programming
 * **Fall 2026:** CS-142 & CNET-142 — Introduction to Python Programming
