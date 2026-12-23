@@ -178,4 +178,4 @@ Adapted and expanded from **[Dr. Jim D. Pham's](https://github.com/devservice-or
 
 * [Fundamentals First, AI Second](https://github.com/devservice-ora/AI/blob/main/TOTS_Access_Equitable_AI_Infrastructure_Fundamentals_First_Learning_Model.md) — Independent verification & technical workflow
 
-* [DIFF Evaluation Rubric Model](https://github.com/devservice-ora/AI/blob/main/DIFF_Evaluation_Rubric_Model.md) — Dual-Instructor Fundamentals-First classroom grading rubric
+* [DIFF Evaluation Rubric Model](https://github.com/devservice-ora/AI/blob/main/Program_Logic_Grading_Rubric_Model.md) — Dual-Instructor Fundamentals-First classroom grading rubric
