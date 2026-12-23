@@ -170,7 +170,7 @@ flowchart LR
 
 ## 📚 Source & Lineage
 
-Adapted and expanded from **Dr. Jim D. Pham's** doctoral research *Virtual University: Working through the Work of Making Work Mobile* (based on Robins, Chapter 5), reimagined for **AI-mediated learning** within the **TOTS Learning Model** series.
+Adapted and expanded from **[Dr. Jim D. Pham's](https://github.com/devservice-ora/AI/blob/main/My%20Professional%20Portfolio.md)** doctoral research *Virtual University: Working through the Work of Making Work Mobile* (based on Robins, Chapter 5), reimagined for **AI-mediated learning** within the **TOTS Learning Model** series.
 
 ### Related Models
 
