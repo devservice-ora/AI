@@ -7,8 +7,8 @@
 **Live Classroom Pilot:**
 
 * **Summer 2026:** CS-102 — Introduction to C++ Programming
-
 * **Fall 2026:** CS-142 & CNET-142 — Introduction to Python Programming
+* **Pilot Outcomes:** The pilot programs were successful—students' test scores improved, and students seemed more eager to learn.
 
 > **Quick Jump:** [🧠 Model Alignment](#-model-alignment-tots-place-less-ai-university--the-diff-model) • [🎯 Learning Objective](#-learning-objective) • [📋 100-Point Rubric](#-100-point-rubric--learning-outcomes) • [📦 Submission Checklist](#-submission-checklist) • [🤝 Dual-Instructor Workflow](#-dual-instructor-grading-workflow-ai-instructor--human-instructor) • [💻 Worked Sample](#-worked-sample-overtime-pay-calculator) • [🔄 Cross-Course & CSV](#-cross-course--lms-adaptability) • [📚](#-references) References
 
