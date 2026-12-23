@@ -2,7 +2,7 @@
 
 **Model Name:** **The Dual-Instructor Fundamentals-First (DIFF) Evaluation Model**
 
-> **Model Origin:** Developed by **Dr. Jim D. Pham** in early 2026 and used in his programming classes at **Ohlone College**.
+> **Model Origin:** Developed by **[Dr. Jim D. Pham](https://github.com/devservice-ora/AI/blob/main/My%20Professional%20Portfolio.md)** in early 2026 and used in his programming classes at **Ohlone College**.
 
 **Live Classroom Pilot:**
 
