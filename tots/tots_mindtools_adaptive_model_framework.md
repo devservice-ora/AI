@@ -8,14 +8,6 @@ Building upon the technology-based [**MindTools**](https://github.com/devservice
 
 > **Disclaimer:** The information in these archives aims to enhance social knowledge and disseminate information about artificial intelligence (AI) and its impact on future education.
 
-## 🎯 Learning Outcomes
-
-* Explain how multiple Mindtools pathways can lead to the same objective truth through an interconnected knowledge structure.
-
-* Use AI effectively to map initial problem relationships and scaffold analytical exploration before committing to a tool.
-
-* Evaluate different Mindtool categories across the **Dimension of Weight** (Logical/Deterministic, Empirical/Simulated, and Conceptual/Relational).
-
 ## 🧩 Background
 
 Imagine the **universe** is a massive puzzle that has already been built and functions in perfect harmony. There is **only one way the puzzle pieces connect** (the **Universal Truth**), but there are **hundreds of different ways you can explore and interact with it**.
@@ -28,9 +20,15 @@ This model relies on the idea that **everything in the universe is fundamentally
 
 Ultimately, the specific methodology a learner selects matters far less than the final destination: **as long as one arrives at the answer, that is what is important**. Even if a selected path is not optimal—whether it takes longer, requires more trial and error, or feels less direct—it remains a valid and valuable cognitive journey if it successfully anchors the learner's understanding in the final truth. Furthermore, this navigation process is dynamic; a learner's ability to select, refine, and execute these pathways can be significantly improved with experience.
 
+## 🎯 Learning Outcomes
+
+* Explain how multiple Mindtools pathways can lead to the same objective truth through an interconnected knowledge structure.
+* Use AI effectively to map initial problem relationships and scaffold analytical exploration before committing to a tool.
+* Evaluate different Mindtool categories across the **Dimension of Weight** (Logical/Deterministic, Empirical/Simulated, and Conceptual/Relational).
+
 ## 📊 The Graphical Diagram
 
-![Figure 1: The Mindtools Adaptive Model — One Truth, Many Paths](https://github.com/devservice-ora/AI/blob/main/tots/tots_mindtools_adaptive_model_framework.jpeg)
+![Figure 1: The Mindtools Adaptive Model — One Truth, Many Paths](https://github.com/devservice-ora/AI/blob/main/tots/assets/tots_mindtools_adaptive_model_framework.jpeg)
 
 *Figure 1.* **Section 1 (The Cognitive Workflow)** illustrates multiple pathways leading to a single answer, utilizing various Mindtools throughout the process. The journey begins with an *initial idea*, moves through AI-assisted mapping and exploration, and converges on a *unified answer*, highlighting the interplay among diverse approaches and their collective contribution to reaching one conclusion.
 
