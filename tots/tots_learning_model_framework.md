@@ -12,7 +12,7 @@ Inspired by the vision of shaping the *thinkers of tomorrow*, this project, **TO
 
 ## 🛠️ Case Study: Train of Thought Synthesis (TOTS)
 
-This case study focuses on the Train of Thought Synthesis (TOTS) method. As a practical demonstration of the **TOTS** learning model, this [*GitHub*](https://github.com/devservice-ora) project and this platform [*totsllc.com*](http://www.totsllc.com/) were architected from the ground up. This involved web application development and configuring domain hosting in direct collaboration with AI agents. I successfully deployed the platform to the **cloud** in less than a day. This experience showcases the potential of AI as a collaborative partner in the development of educational technology.
+This case study focuses on the Train of Thought Synthesis (TOTS) method. As a live **pilot** and practical demonstration of the **TOTS** learning model, this [*GitHub*](https://github.com/devservice-ora) project and the platform [*totsllc.com*](http://www.totsllc.com/) were architected from the ground up. This involved web application development and configuring domain hosting in direct collaboration with AI agents. I successfully deployed the pilot platform to the **cloud** in less than a day. This experience showcases the potential of AI as a collaborative partner in the development of educational technology.
 
 ---
 
@@ -71,7 +71,7 @@ Imagine a student who is deeply **engaged in a learning activity**, such as stud
 
 ## ⚙️ Step-by-Step Execution Process
 
-In practice, these two phases bridge theory and execution—just as `totsllc.com` moved from rapid architectural brainstorming (**Phase 1**) to live cloud deployment and iteration (**Phase 2**), students apply the same loop to move from first exposure to verified mastery.
+In practice, these two phases bridge theory and execution—just as the `totsllc.com` live **pilot** moved from rapid architectural brainstorming (**Phase 1**) to live cloud deployment and iteration (**Phase 2**), students apply the same loop to move from first exposure to verified mastery.
 
 ### 🔄 Phase 1: Short-Term to Long-Term Memory Transfer
 1. **Capture the Train of Thought via Ambient IoT (Repetition):** While engaged in a learning activity, ambient Internet of Things (IoT) hardware—such as a smart desk microphone, an open earpiece, or an always-ready wearable device—unobtrusively streams your vocalized insights, hypotheses, and breakthroughs the moment they come to mind. This keeps you focused on your work while reinforcing the concept through immediate verbal articulation.
@@ -94,7 +94,7 @@ In practice, these two phases bridge theory and execution—just as `totsllc.com
 
 This diagram illustrates the concept of *train of thought pathway* and the mechanism of instinctive information organization, illustrating the natural methodologies through which individuals disseminate and retain information within their cognitive repositories. It serves as a visual representation of the processes involved in the systematic mapping of information, reflecting the inherent ways knowledge is preserved and structured within one's collective information repository for later retrieval and sharing (e.g., [GitHub](https://github.com/devservice-ora)).
 
-![Train of Thought Synthesis (TOTS) Learning Model diagram showing Handling and Learning Outcomes, Memory Retention Timeline, Traditional vs. Conversational Pathway, Two-Phase Cognitive Cycle, and Dynamic Learning Portfolio](https://github.com/devservice-ora/AI/blob/main/tots/tots_learning_model_framework.jpeg)
+![Train of Thought Synthesis (TOTS) Learning Model diagram showing Handling and Learning Outcomes, Memory Retention Timeline, Traditional vs. Conversational Pathway, Two-Phase Cognitive Cycle, and Dynamic Learning Portfolio](https://github.com/devservice-ora/AI/blob/main/tots/assets/tots_learning_model_framework.jpeg)
 *Figure 1: The Train of Thought Synthesis (TOTS) Learning Model—from real-time ambient capture to dynamic knowledge graph and portfolio growth.*
 
 ---
@@ -114,7 +114,7 @@ Use this quick rubric after a learning session to verify that your workflow prod
 
 ## 🔗 References
 
-* Pham, J. D. *A Case Study of Classroom Podcast in Ohlone Community College.* Doctoral dissertation, Alliant International University. [View PDF](https://github.com/devservice-ora/articles/blob/main/Dissertation%20-%20A%20Case%20Study%20of%20the%20Classroom%20Podcast.pdf)
+* Pham, J. D. *A Case Study of Classroom Podcast in Ohlone Community College.* Doctoral dissertation, Alliant University. [View PDF](https://github.com/devservice-ora/articles/blob/main/Dissertation%20-%20A%20Case%20Study%20of%20the%20Classroom%20Podcast.pdf)
 * Pham, J. D. (2005). *Theories of Adult Learning.* [View PDF](https://github.com/devservice-ora/presentations/blob/main/Theories%20of%20Adult%20Learning%20-2005.pdf)
 * Pham, J. D. *MindTools Foundation for TOTS: Comprehensive Overview.* [View Document](https://github.com/devservice-ora/AI/blob/main/tots/tots_mindtools_foundation_overview.md)
 * Pham, J. D. *Educational Technology & MindTools Research Index.* [View Repository](https://github.com/devservice-ora/articles/blob/main/README.md#2-educational-technology--mindtools)
