@@ -8,6 +8,8 @@ Traditional higher education was built around a physical campus tasked with thre
 
 **AI-mediated learning** advances this structural shift by introducing an **AI-Instructor**: an adaptive, continuously accessible pedagogical layer capable of synthesizing, personalizing, tutoring, and evaluating knowledge on demand across digital devices. By decoupling synchronous instruction from physical attendance, this approach reduces the traditional role of the campus as the primary gatekeeper of higher education. Rather than merely replicating physical classrooms in online environments, this **Learning Model** reorients education from location-bound delivery toward ubiquitous, AI-orchestrated learning, underpinned by **Human-in-the-Loop** governance and mentorship.
 
+!["The Place-Less AI University Model](https://github.com/devservice-ora/AI/blob/main/tots/assets/the_place_less_ai_university_learning_model.jpeg)
+
 ## 🎯 Learning Outcomes
 
 By adopting or studying this Learning Model, learners, educators, and institutional leaders will be able to:
