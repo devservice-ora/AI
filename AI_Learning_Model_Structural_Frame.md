@@ -2,9 +2,9 @@
 
 ### 🧠 Overview
 
-Grounded in the Core Philosophy from Jim D. Pham's doctoral study, this AI learning model translates foundational organizational theory into an interactive diagnostic and curriculum framework. It synthesizes classical management principles (Taylor, Weber), structural configurations (Mintzberg, Helgesen), and team-performance dynamics (Katzenbach & Smith) to help learners analyze how organizations divide labor, coordinate work, respond to environmental shifts, and navigate structural dilemmas.
+Grounded in the Core Philosophy from Dr. Jim D. Pham's doctoral study, this AI learning model translates foundational organizational theory into an interactive diagnostic and curriculum framework. It synthesizes classical management principles (Taylor, Weber), structural configurations (Mintzberg, Helgesen), and team-performance dynamics (Katzenbach & Smith) to help learners analyze how organizations divide labor, coordinate work, respond to environmental shifts, and navigate structural dilemmas.
 
-!["AI Learning Model: Structural Frame Diagram](https://github.com/devservice-ora/AI/blob/main/AI_Learnin_Model_Structural_Frame.jpeg)
+!["AI Learning Model: Structural Frame Diagram](https://github.com/devservice-ora/AI/blob/main/tots/assets/ai_learning_model_structural_frame.jpeg)
 
 ### 🎯 Learning Outcomes
 
