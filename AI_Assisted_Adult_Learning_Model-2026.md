@@ -2,7 +2,7 @@
 
 The **AI-Assisted Adult Learning Model** provides a practical framework for embedding artificial intelligence as a supportive tool—rather than a replacement for human instruction—in higher education, workplace reskilling, and flexible online learning. Grounded in adult learning theory, it connects target learner outcomes with flexible AI assistance, human-centered facilitation, and real-world application to support autonomous, self-directed growth.
 
-![AI-Assisted Adult Learning Model Diagram](https://github.com/devservice-ora/AI/blob/main/tots/assets/ai_assisted_community_learning_model.jpeg)
+![AI-Assisted Adult Learning Model Diagram](https://github.com/devservice-ora/AI/blob/main/tots/assets/ai_assisted_adult_learning_model-2026.jpeg)
 
 ## 🎯 1. Target Learner Outcomes & Expected Impact
 
