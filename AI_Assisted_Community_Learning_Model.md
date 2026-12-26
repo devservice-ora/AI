@@ -1,10 +1,10 @@
 # AI-Assisted Community Learning Model
 
-Building on Jim D. Pham’s *Learning College in his doctoral study: A Community Learning System* framework, this enhanced **AI-Assisted Community Learning Model** weaves AI directly into the shared learning loop, cross-role hub, and community feedback ring to create an adaptive, continuously evolving ecosystem.
+Building on Dr. Jim D. Pham’s *Learning College in his doctoral study: A Community Learning System* framework, this enhanced **AI-Assisted Community Learning Model** weaves AI directly into the shared learning loop, cross-role hub, and community feedback ring to create an adaptive, continuously evolving ecosystem.
 
 ### 🖼️ Visual Diagram
 
-![AI-Assisted Community Learning Model Diagram](https://github.com/devservice-ora/AI/blob/main/AI_Assisted_Community_Learning_Model.jpeg)
+![AI-Assisted Community Learning Model Diagram](https://github.com/devservice-ora/AI/blob/main/tots/assets/ai_assisted_community_learning_model.jpeg)
 
 ### 📝 Model Description
 
