@@ -2,14 +2,11 @@
 
 **From Foundational Digital Literacy Research to Train of Thought Synthesis (TOTS) for Current AI Tools**
 
-*Author: Dr. Jim D. Pham | Frameworks: Train of Thought Synthesis (TOTS), MindTools, & "Fundamentals First, AI Second"*  
-*Version 1.0 | Last Updated: December 2026*
-
 ---
 
-## 📋 Executive Overview
+## 📋 Overview
 
-This compendium unifies two decades of technology evaluation philosophy into a single reference architecture for current AI ecosystems. It traces the evolution from foundational principles established in my **AI Tools Evaluation** framework—which warned against hype-driven upgrades, highlighted the model-to-workflow capability gap, and championed visual-cognitive MindTools—through a **General AI Tools Evaluation Learning Model**, culminating in the **TOTS AI Tools Evaluation Learning Model** designed for modern classroom and enterprise environments.
+Authored by **[Dr. Jim D. Pham](https://github.com/devservice-ora/articles/blob/main/README.md)** and grounded in the **Train of Thought Synthesis (TOTS)**, **MindTools**, and **"Fundamentals First, AI Second"** frameworks, this compendium unifies two decades of technology evaluation philosophy into a single reference architecture for current AI ecosystems. It traces the evolution from foundational principles established in my **AI Tools Evaluation** framework—which warned against hype-driven upgrades, highlighted the model-to-workflow capability gap, and championed visual-cognitive MindTools—through a **General AI Tools Evaluation Learning Model**, culminating in the **TOTS AI Tools Evaluation Learning Model** designed for modern classroom and enterprise environments.
 
 ## 🎯 Target Learning Outcomes
 
@@ -202,10 +199,9 @@ Score each item **0 (Not Met)**, **1 (Partially Met)**, or **2 (Fully Met)**:
 
 ## 📚 Related References
 
-* **Train of Thought Synthesis (TOTS) Learning Model** — Core cognitive synthesis and conditional node-routing architecture (`totsllc.com`).
-
-* **MindTools Framework** — Visual-spatial scaffolding and externalized reasoning models.
-
-* **AI Acceptable Use Policy: *Fundamentals First, AI Second*** — Coursework governance requiring independent working solutions prior to AI peer review.
-
-* **The Place-Less AI University Model** — Human-in-the-loop governance and AI-mediated institutional design (`The_Place_Less_AI_University_Learning_Model.md`).
+* **[Train of Thought Synthesis (TOTS) Learning Model](http://www.totsllc.com/)** — Core cognitive synthesis and conditional node-routing architecture (`totsllc.com`).
+* **[MindTools Framework](http://www.totsllc.com/)** — Visual-spatial scaffolding and externalized reasoning models.
+* **[AI Acceptable Use Policy: *Fundamentals First, AI Second*](http://www.totsllc.com/)** — Coursework governance requiring independent working solutions prior to AI peer review.
+* **[The Place-Less AI University Model](https://github.com/devservice-ora/AI/blob/main/The_Place_Less_AI_University_Learning_Model.md)** — Human-in-the-loop governance and AI-mediated institutional design.
+* **[AI Learning Model Structural Frame](https://github.com/devservice-ora/AI/blob/main/AI_Learning%20Model_Structural_Frame.jpeg)** — Visual structural frame diagram grounded in Dr. Jim D. Pham's doctoral research.
+* **[GitHub Repository: devservice-ora](https://github.com/devservice-ora)** — Public repositories housing the TOTS, MindTools, and AI-mediated learning model artifacts.
