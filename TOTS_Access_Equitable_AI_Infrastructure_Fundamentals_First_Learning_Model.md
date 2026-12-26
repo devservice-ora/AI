@@ -6,7 +6,7 @@ The **TOTS-Access** model is an equitable, human-centered framework grounded in 
 
 ## 🗺️ Visual Overview
 
-![TOTS-Access: Equitable AI Infrastructure & Fundamentals-First Learning Model](https://github.com/devservice-ora/AI/blob/main/TOTS_Access_Equitable_AI_Infrastructure_Fundamentals_First_Learning_Model.jpeg)
+![TOTS-Access: Equitable AI Infrastructure & Fundamentals-First Learning Model](https://github.com/devservice-ora/AI/blob/main/tots/assets/tots_access_equitable_ai_infrastructure_fundamentals_first_learning_model.jpeg)
 
 ## 🎯 Learning Outcomes
 
