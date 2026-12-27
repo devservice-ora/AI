@@ -1,4 +1,4 @@
-# 📘 AI Learning Notes & Study Guide
+# 📘 AI Learning Guide
 
 ## 📄 Description
 This guide organizes the learning notes from **My AI Learning** into a structured, progressive curriculum covering the foundations, workflows, practical applications, and governance of artificial intelligence. It connects an online-first, AI-era educational philosophy with core technical concepts—from traditional machine learning lifecycles and deep learning to Large Language Models (LLMs), computer vision, and machine translation—alongside hands-on prompting labs, concrete examples, data science stages, career skill stacking, and ethical AI deployment.
