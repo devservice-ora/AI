@@ -74,6 +74,7 @@ The text highlights the importance of mastering fundamental concepts in Computer
 
 ### AI Guidelines, Prompt Guides & Directories
 
+* [**AI Learning Guide**](https://github.com/devservice-ora/AI/blob/main/ai_learning_guide.md): Structured learning guide covering AI concepts, terminology, examples, and learning resources.
 * [**AI Fundamentals First**](https://github.com/devservice-ora/AI/blob/main/AI%20Acceptable%20Use%20Policy%3A%20Fundamentals%20First.md): It's essential to understand the fundamentals before utilizing AI tools for assistance.
 * [**AI Acceptable Use Guidelines**](https://github.com/devservice-ora/AI/blob/main/AI%20Acceptable%20Use%20Guidelines%20for%20CS%20Students.md): Official academic syllabus guidelines outlining boundaries for generative AI tool deployment in computer science and programming courses.
 * [**AI Tool Evaluation Framework**](https://github.com/devservice-ora/AI/blob/main/AI%20Tool%20Evaluation%20Framework.md): AI Tool Evaluation Framework & Comparative Methodology.
