@@ -29,39 +29,41 @@ graph TD
     %% Styling definitions
     classDef stage fill:#f8fafc,stroke:#64748b,stroke-width:2px,color:#0f172a;
     classDef input fill:#eff6ff,stroke:#3b82f6,stroke-width:2px,color:#1e40af;
-    classDef brain fill:#f0fdf4,stroke:#22c55e,stroke-width:2px,color:#15803d;
     classDef process fill:#faf5ff,stroke:#a855f7,stroke-width:2px,color:#6b21a8;
     classDef output fill:#fef2f2,stroke:#ef4444,stroke-width:2px,color:#991b1b;
 
-    %% STAGE 1: Training (The Foundation)
-    subgraph S1 ["Phase 1: Reading the Whole Library (Training)"]
-        A["📚 Internet, Books & Articles<br>(Massive Text Library)"] -->|Model reads patterns<br>for months| B["🧠 The LLM Brain<br>(Billions of connections & probabilities)"]
-        B -.->|Learns what words usually<br>follow each other| B
+    %% STAGE 1: Training
+    subgraph S1["Phase 1: Reading the Whole Library (Training)"]
+        A["📚 Internet, Books & Articles<br/>(Massive Text Library)"] -->|"Model reads patterns<br/>for months"| B["🧠 The LLM Brain<br/>(Billions of connections & probabilities)"]
     end
 
     %% STAGE 2: User Input
-    subgraph S2 ["Phase 2: Your Prompt (Input)"]
-        C["👤 You ask a question:<br>'The sky is ____'"]:::input -->|Step 1: Tokenization<br>(Splits text into chunks)| D["🧩 Word Fragments<br>['The', ' sky', ' is']"]:::process
+    subgraph S2["Phase 2: Your Prompt (Input)"]
+        C["👤 You ask a question:<br/>The sky is ____"] -->|"Step 1: Tokenization<br/>(Splits text into chunks)"| D["🧩 Word Fragments<br/>The / sky / is"]
     end
 
     %% STAGE 3: Under the Hood Processing
-    subgraph S3 ["Phase 3: Inside the Brain (Thinking)"]
-        D -->|Step 2: Vectors<br>(Converts words into numbers)| E["🔢 Numerical Map<br>(Calculates meaning & context)"]:::process
-        E -->|Step 3: Attention Mechanism<br>(Asks 'What matters most here?')| F["🔍 Focuses on 'sky' & 'is'"]:::process
-        F -->|Step 4: Guessing Game<br>(Calculates likelihoods)| G["🎲 Word Probability List<br>• blue: 85%<br>• cloudy: 8%<br>• falling: 2%"]:::process
+    subgraph S3["Phase 3: Inside the Brain (Thinking)"]
+        D -->|"Step 2: Vectors<br/>(Converts words into numbers)"| E["🔢 Numerical Map<br/>(Calculates meaning & context)"]
+        E -->|"Step 3: Attention Mechanism<br/>(What matters most here?)"| F["🔍 Focuses on sky & is"]
+        F -->|"Step 4: Guessing Game<br/>(Calculates likelihoods)"| G["🎲 Word Probability List<br/>• blue: 85%<br/>• cloudy: 8%<br/>• falling: 2%"]
     end
 
     %% STAGE 4: Output Generation
-    subgraph S4 ["Phase 4: The Answer (Output)"]
-        G -->|Step 5: Picks best match| H["✍️ Word Selected:<br>'blue'"]:::output
-        H -->|Loops back to predict<br>the NEXT word| I["🔄 'The sky is blue.'"]:::output
-        I -->|Finished when done| J["✨ Complete Response on Screen"]:::output
+    subgraph S4["Phase 4: The Answer (Output)"]
+        G -->|"Step 5: Picks best match"| H["✍️ Word Selected: blue"]
+        H -->|"Loops back to predict<br/>the NEXT word"| I["🔄 The sky is blue."]
+        I -->|"Finished when done"| J["✨ Complete Response on Screen"]
     end
 
     %% Connections across stages
-    B -.->|Powers| F
+    B -.->|"Powers"| F
 
+    %% Apply classes
     class A,B stage;
+    class C input;
+    class D,E,F,G process;
+    class H,I,J output;
 ```
 
 1. **Phase 1 — Massive Reading (Training):** The model learns statistical patterns across books, articles, and web text—mapping which words and ideas usually follow one another.
