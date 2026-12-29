@@ -204,6 +204,7 @@ LLMs are trained on massive text corpora (e-books, news, web text) to perform **
 ---
 
 ## 🔗 References
+* **[TOTS Prompt & Chatbot Problem-Solving Model](https://github.com/devservice-ora/AI/blob/main/tots_prompt_chatbot_problem_solving_model.md)**
 * **Cisco Networking Academy – Main Portal:** https://www.netacad.com/
 * **Introduction to Modern AI:** Core concepts covering AI foundations, computer vision, machine translation, and chatbot prompting (https://www.netacad.com/courses/introduction-to-modern-ai)
 * **Introduction to Data Science:** Data science lifecycle, analytics types, and AI/ML career pathways (https://www.netacad.com/courses/introduction-to-data-science)
