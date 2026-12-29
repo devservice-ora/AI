@@ -12,10 +12,64 @@ Part of the TOTS ecosystem, this model turns an independent problem-solving atte
 
 By applying this model, learners will be able to:
 
+* Explain in plain language how a Large Language Model (LLM) processes prompts and predicts responses—and why that makes clear constraints and human verification essential.
 * Formulate structured prompts using the **PARTS** framework (**P**urpose, **A**udience, **R**elevance, **T**one, **S**tructure) to elicit diagnostic hints rather than ready-made answers.
 * Apply core prompt-writing rules—consistency, clarity, separation, avoiding over-engineering, and avoiding ambiguity—to get dependable first drafts.
 * Evaluate chatbot-generated logic traces, risk warnings, and alternative perspectives before acting on them (human-in-the-loop).
 * Identify hidden flaws—such as faulty assumptions, missed edge cases, resource limits, or unclear steps—within the scope of their available tools and constraints.
+
+---
+
+## 🤖 How an LLM Works (Why PARTS Prompting Matters)
+
+Before writing a prompt, it helps to understand what happens under the hood. Think of a Large Language Model (LLM) like **the world's most advanced predictive text**: it does not "know" facts the way a human does, but predicts the most probable next word based on patterns in your prompt.
+
+```mermaid
+graph TD
+    %% Styling definitions
+    classDef stage fill:#f8fafc,stroke:#64748b,stroke-width:2px,color:#0f172a;
+    classDef input fill:#eff6ff,stroke:#3b82f6,stroke-width:2px,color:#1e40af;
+    classDef brain fill:#f0fdf4,stroke:#22c55e,stroke-width:2px,color:#15803d;
+    classDef process fill:#faf5ff,stroke:#a855f7,stroke-width:2px,color:#6b21a8;
+    classDef output fill:#fef2f2,stroke:#ef4444,stroke-width:2px,color:#991b1b;
+
+    %% STAGE 1: Training (The Foundation)
+    subgraph S1 ["Phase 1: Reading the Whole Library (Training)"]
+        A["📚 Internet, Books & Articles<br>(Massive Text Library)"] -->|Model reads patterns<br>for months| B["🧠 The LLM Brain<br>(Billions of connections & probabilities)"]
+        B -.->|Learns what words usually<br>follow each other| B
+    end
+
+    %% STAGE 2: User Input
+    subgraph S2 ["Phase 2: Your Prompt (Input)"]
+        C["👤 You ask a question:<br>'The sky is ____'"]:::input -->|Step 1: Tokenization<br>(Splits text into chunks)| D["🧩 Word Fragments<br>['The', ' sky', ' is']"]:::process
+    end
+
+    %% STAGE 3: Under the Hood Processing
+    subgraph S3 ["Phase 3: Inside the Brain (Thinking)"]
+        D -->|Step 2: Vectors<br>(Converts words into numbers)| E["🔢 Numerical Map<br>(Calculates meaning & context)"]:::process
+        E -->|Step 3: Attention Mechanism<br>(Asks 'What matters most here?')| F["🔍 Focuses on 'sky' & 'is'"]:::process
+        F -->|Step 4: Guessing Game<br>(Calculates likelihoods)| G["🎲 Word Probability List<br>• blue: 85%<br>• cloudy: 8%<br>• falling: 2%"]:::process
+    end
+
+    %% STAGE 4: Output Generation
+    subgraph S4 ["Phase 4: The Answer (Output)"]
+        G -->|Step 5: Picks best match| H["✍️ Word Selected:<br>'blue'"]:::output
+        H -->|Loops back to predict<br>the NEXT word| I["🔄 'The sky is blue.'"]:::output
+        I -->|Finished when done| J["✨ Complete Response on Screen"]:::output
+    end
+
+    %% Connections across stages
+    B -.->|Powers| F
+
+    class A,B stage;
+```
+
+1. **Phase 1 — Massive Reading (Training):** The model learns statistical patterns across books, articles, and web text—mapping which words and ideas usually follow one another.
+2. **Phase 2 — Chopping It Up (Tokenization):** Your prompt is split into bite-sized chunks called **tokens** (word fragments like `"The"`, `" sky"`, `" is"`).
+3. **Phase 3 — Finding Context (Attention & Probability):** Tokens become numbers so the model can focus on what matters most in your request and calculate odds for the next word.
+4. **Phase 4 — Next-Word Guessing (Output):** The model picks the best match, adds it to the sentence, and repeats **one word at a time** until the response is complete.
+
+> **Why this connects to TOTS & PARTS:** Because an LLM responds to the *patterns and context you give it* (Phase 2 & 3), vague prompts invite generic or fabricated answers. Framing your prompt with **PARTS** gives the model clear **Attention** targets—and **Human-in-the-Loop** review catches errors before you act on them.
 
 ---
 
