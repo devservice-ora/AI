@@ -27,6 +27,7 @@ By completing the Mindtools Framework module, learners will be able to:
 * [2. Resolving Cognitive Conflict & Driving Meaningful Learning](#2-resolving-cognitive-conflict--driving-meaningful-learning)
 * [3. Engineering & Systems Design Alignment](#3-engineering--systems-design-alignment)
 * [4. Everyday Technical Ubiquity](#4-everyday-technical-ubiquity)
+  * [Common Use Case: Troubleshooting a Home Wi-Fi Dead Zone](#common-use-case-troubleshooting-a-home-wi-fi-dead-zone)
 * [5. Related References](#5-related-references)
 
 ---
@@ -129,6 +130,55 @@ flowchart LR
 
 * **Universal Accessibility:** AI Mindtools are not restricted exclusively to advanced software or systems engineers; they are designed for anyone using computers to assist with daily problem-solving.
 * **Interconnected Ecosystem:** AI integrates seamlessly into the baseline, technology-based modeling infrastructure that modern society depends on every day—including internet search, communication protocols, email, and mobile data platforms.
+
+### <a name="common-use-case-troubleshooting-a-home-wi-fi-dead-zone"></a>💡 Common Use Case: Troubleshooting a Home Wi-Fi Dead Zone
+
+A practical, everyday application of the **Mindtools Framework** is diagnosing a slow or dropping home Wi-Fi connection. Rather than blindly rebooting hardware or following a generic checklist, the learner treats the home network as an interconnected system and applies a *Fundamentals First, AI Second* approach:
+
+```mermaid
+flowchart LR
+    accTitle: MindTools Framework Example: Home Wi-Fi Troubleshooting
+    accDescr: A three-stage diagram applying the Mindtools Framework to a home Wi-Fi issue. Stage 1 shows prior knowledge colliding with an anomaly (laptop shows full bars yet drops video calls while phone works). Stage 2 shows the AI Mindtool Engine analyzing Relations (modem to client chain), Operations (branching diagnostic steps), and Interactions (edge-case questioning). Stage 3 shows the revised mental model (signal bars differ from throughput) and verified fix (splitting 2.4 GHz and 5 GHz bands).
+
+    subgraph U1 ["1. Cognitive Inputs"]
+        direction TB
+        UA["Prior Experience<br/>Restarting router helps; closer = stronger signal"]
+        UB{"Cognitive Conflict<br/>Laptop has full bars but drops calls;<br/>phone works fine right next to it"}
+        UA --> UB
+    end
+
+    subgraph U2 ["2. AI Mindtool Engine"]
+        direction LR
+        UC["{ RELATIONS }<br/>ISP Modem → Router → Band (2.4/5 GHz)<br/>→ Obstacles → Client Device"]
+        UD["{ OPERATIONS }<br/>All devices slow? No → Check band<br/>→ Laptop stuck on 2.4 GHz → Switch to 5 GHz"]
+        UE["{ INTERACTIONS }<br/>Edge-case check: What if both are on 5 GHz<br/>and only the laptop lags? (Check VPN/apps)"]
+        UC --> UD --> UE
+    end
+
+    subgraph U3 ["3. Knowledge-Building Output"]
+        direction TB
+        UF["Revised Mental Model<br/>Signal bars measure connection strength,<br/>not bandwidth or band congestion"]
+        UG["Verified Action<br/>Split/rename 2.4 GHz & 5 GHz SSIDs;<br/>lock laptop onto 5 GHz band"]
+        UF --> UG
+    end
+
+    UB --> UC
+    UE --> UF
+```
+
+* **1. Cognitive Inputs & Prior Experience:**
+  * *Baseline Stored Knowledge:* Restarting a router often fixes temporary glitches, and sitting closer to the router generally gives a stronger signal.
+  * *Cognitive Conflict Event (The Anomaly):* Your laptop shows *full* Wi-Fi bars in your home office, yet video calls keep freezing—while your phone works fine on the same network right next to you. Your existing mental model (*"full bars = fast internet"*) breaks down.
+* **2. AI Mindtool Engine (Interactive Scaffolding):**
+  * **`{ RELATIONS }` (Structural Connections):** Instead of blaming the laptop in isolation, the AI helps map the full dependency chain: *ISP Modem → Wi-Fi Router → Frequency Band (2.4 GHz vs. 5 GHz) → Physical Obstacles (walls/appliances) → Client Device (Laptop vs. Phone)*.
+  * **`{ OPERATIONS }` (Simplified UML-Style Logic Chain):** Apply human-centric branching (*"Do this, then do that; if that does not work, try this"*):
+    1. Check if the slowness affects *all* devices → **No** (phone is fine). This rules out the ISP and modem.
+    2. Compare which band each device is using → **Conflict found:** Phone is on 5 GHz; laptop silently dropped back to a congested 2.4 GHz band.
+    3. Switch the laptop to 5 GHz or toggle the Wi-Fi adapter → If speed recovers, stop; if not, check for local Bluetooth/microwave interference or outdated network drivers.
+  * **`{ INTERACTIONS }` (Dynamic Feedback Loop):** As you test, the AI introduces edge cases (*Cognitive Conflict Theory*) to challenge assumptions—for example: *"If both devices are now on 5 GHz and only the laptop still freezes during calls, what background apps or VPNs might be competing for bandwidth?"*
+* **3. Knowledge-Building Output:**
+  * *Structured Mental Model:* Through *Revisionist Theory*, you update your understanding: signal bars only measure **connection strength to the router**, not **bandwidth, band congestion, or end-to-end throughput**.
+  * *Verified Problem-Solving Action:* You split or rename the 2.4 GHz and 5 GHz networks so the laptop stays locked onto the faster band, resolving the drop-offs permanently.
 
 ---
 
